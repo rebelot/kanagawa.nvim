@@ -34,9 +34,9 @@ function M.compile(theme, highlights, termcolors)
         if next(spec) then
             table.insert(lines, ('nvim_set_hl(0, "%s", %s)'):format(hl, inspect(spec):gsub("%s", "")))
         end
-        for i, tcolor in ipairs(termcolors) do
-            table.insert(lines, ('g["terminal_color_%d"] = "%s"'):format(i - 1, tcolor))
-        end
+    end
+    for i, tcolor in ipairs(termcolors) do
+        table.insert(lines, ('g["terminal_color_%d"] = "%s"'):format(i - 1, tcolor))
     end
     table.insert(lines, "end)")
 
