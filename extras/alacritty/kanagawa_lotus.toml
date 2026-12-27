@@ -26,7 +26,7 @@ white = "#43436c"
 
 [colors.selection]
 background = '#c9cbd1'
-foreground = '#dcd7ba'
+text = '#43436c'
 
 [[colors.indexed_colors]]
 index = 16
